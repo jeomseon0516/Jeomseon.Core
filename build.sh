@@ -3,7 +3,7 @@ set -euo pipefail
 
 repository_root="$(cd "$(dirname "$0")" && pwd)"
 configuration="${CONFIGURATION:-Release}"
-version="${VERSION:-0.1.0}"
+version="${VERSION:-0.2.0}"
 project="$repository_root/Source~/Jeomseon.Core/Jeomseon.Core.csproj"
 source_directory="$repository_root/Source~/Jeomseon.Core"
 tests="$repository_root/Tests~/Jeomseon.Core.Tests/Jeomseon.Core.Tests.csproj"
