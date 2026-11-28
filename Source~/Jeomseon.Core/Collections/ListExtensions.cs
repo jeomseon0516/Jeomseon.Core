@@ -34,14 +34,14 @@ namespace Jeomseon.Collections
         /// <param name="index">제거할 요소의 인덱스입니다.</param>
         /// <typeparam name="T">요소 타입입니다.</typeparam>
         /// <returns></returns>
-        public static bool RemoveAtSwapBack<T>(this List<T> source, int index)
+        public static void RemoveAtSwapBack<T>(this List<T> source, int index)
         {
-            int lastIndex = list.Count - 1;
+            int lastIndex = source.Count - 1;
 
             if (index != lastIndex)
-                list[index] = list[lastIndex];
+                source[index] = source[lastIndex];
 
-            list.RemoveAt(lastIndex);
+            source.RemoveAt(lastIndex);
         }
 
         /// <summary>지정한 인덱스의 요소를 제거하고 가져옵니다.</summary>
