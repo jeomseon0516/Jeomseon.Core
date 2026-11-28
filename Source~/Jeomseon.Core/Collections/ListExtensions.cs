@@ -27,6 +27,23 @@ namespace Jeomseon.Collections
             return true;
         }
 
+        /// <summary>
+        /// 지정한 인덱스의 요소를 마지막 요소와 자리를 바꾸고 마지막 인덱스의 요소를 비웁니다.
+        /// </summary>
+        /// <param name="source">검색할 목록입니다.</param>
+        /// <param name="index">제거할 요소의 인덱스입니다.</param>
+        /// <typeparam name="T">요소 타입입니다.</typeparam>
+        /// <returns></returns>
+        public static bool RemoveAtSwapBack<T>(this List<T> source, int index)
+        {
+            int lastIndex = list.Count - 1;
+
+            if (index != lastIndex)
+                list[index] = list[lastIndex];
+
+            list.RemoveAt(lastIndex);
+        }
+
         /// <summary>지정한 인덱스의 요소를 제거하고 가져옵니다.</summary>
         /// <typeparam name="T">요소 타입입니다.</typeparam>
         /// <param name="source">대상 목록입니다.</param>
